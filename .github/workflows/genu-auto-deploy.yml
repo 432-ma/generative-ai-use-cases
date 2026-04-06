@@ -50,6 +50,8 @@ jobs:
                   - npm ci
               build:
                 commands:
+                  - echo "Setting up environment..."
+                  - npm run setup:prd
                   - echo "Running CDK Bootstrap..."
                   - npx -w packages/cdk cdk bootstrap
                   - echo "Deploying environment -pr-${PR_NUMBER}..."
