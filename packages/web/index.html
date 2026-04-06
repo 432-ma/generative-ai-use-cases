@@ -14,6 +14,19 @@
       href="https://fonts.googleapis.com/css?family=Noto+Sans+JP&family=Sarabun"
       rel="stylesheet" />
     <title>GenAI Use Cases</title>
+    <script src="/setup.js"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag('js', new Date());
+      if (window.myAppData && window.myAppData.gaMeasurementId) {
+        gtag('config', window.myAppData.gaMeasurementId);
+      }
+    </script>
   </head>
   <body class="font-body">
     <div id="root"></div>
